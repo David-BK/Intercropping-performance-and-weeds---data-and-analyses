@@ -1,0 +1,2 @@
+# Intercropping-performance-and-weeds---data-and-analyses
+Additional data and data analyses on crop biomass and yield in weedy and herbicide-treated cereal-legume intercropping systems, accompanying the published paper in European Journal of Agronomy, titled "Managing species dominance in cereal-legume intercrop systems", doi:[TBD]. Raw data used in the analyses can be found at doi:10.17026/LS/GACETG.
